@@ -1,0 +1,31 @@
+city,country,population,region
+Tokyo,Japan,13960000,Asia
+Delhi,India,32900000,Asia
+Shanghai,China,24870000,Asia
+Mumbai,India,20700000,Asia
+Beijing,China,21540000,Asia
+Osaka,Japan,2760000,Asia
+Chennai,India,7700000,Asia
+Chengdu,China,9040000,Asia
+New York,USA,8340000,Americas
+Los Angeles,USA,3980000,Americas
+São Paulo,Brazil,12330000,Americas
+Mexico City,Mexico,9210000,Americas
+Chicago,USA,2700000,Americas
+Buenos Aires,Argentina,3070000,Americas
+Toronto,Canada,2930000,Americas
+Lima,Peru,11200000,Americas
+London,UK,9540000,Europe
+Paris,France,2160000,Europe
+Berlin,Germany,3770000,Europe
+Madrid,Spain,3360000,Europe
+Rome,Italy,2870000,Europe
+Warsaw,Poland,1860000,Europe
+Vienna,Austria,1920000,Europe
+Amsterdam,Netherlands,910000,Europe
+Cairo,Egypt,21750000,Africa
+Lagos,Nigeria,15300000,Africa
+Kinshasa,Congo,17070000,Africa
+Johannesburg,South Africa,6130000,Africa
+Nairobi,Kenya,5120000,Africa
+Casablanca,Morocco,3960000,Africa
